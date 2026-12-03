@@ -860,6 +860,7 @@ REPLACE INTO `creature_template_addon` (`entry`, `mount`, `stand_state`, `sheath
 (10117, 0, 7, 1, 0, 0, NULL), -- Tortured Slave
 (12944, 0, 0, 1, 0, 0, NULL), -- Lokhtos Darkbargainer
 (15549, 0, 0, 1, 0, 0, '25824'), -- Elder Morndeep
+(16050, 0, 0, 1, 0, 0, '8601'), -- Rotfang
 (16051, 0, 0, 1, 0, 0, '12360'), -- Snokh Blackspine
 (16079, 0, 0, 1, 0, 0, NULL); -- Theldren Trigger
 

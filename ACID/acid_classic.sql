@@ -14351,6 +14351,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Elder Morndeep (15549)
 -- Lefty (16049) - creature_spell_list
 -- Rotfang 16050 - creature_spell_list
+('1605001','16050','11','0','100','0','0','0','0','0','0','0','11','8601','0','34','0','0','0','0','0','0','0','0','Rotfang - Cast Slowing Poison on Spawn'),
 -- Snokh Blackspine (16051) - creature_spell_list
 ('1605101','16051','4','0','100','0','0','0','0','0','0','0','57','1','25','0','0','0','0','0','0','0','0','0','Snokh Blackspine - Enable Range Mode on Aggro'),
 -- Malgen Longspear 16052 - creature_spell_list
