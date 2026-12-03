@@ -19681,6 +19681,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1469704','14697','4','0','100','0','0','0','0','0','0','0','11','28313','0','0','0','0','0','0','0','0','0','0','Lumbering Horror - Cast Aura of Fear on Aggro'),
 ('1469705','14697','0','0','100','1025','0','17000','17000','17000','0','0','11','16790','1','0','0','0','0','0','0','0','0','0','Lumbering Horror - Cast Knockdown'),
 ('1469706','14697','0','0','100','1025','5000','10000','5000','10000','0','0','11','5568','15','0','0','0','0','0','0','0','0','0','Lumbering Horror - Cast Trample'),
+('1469707','14697','11','0','100','0','0','0','0','0','0','0','11','28292','0','34','11','28126','0','34','0','0','0','0','Lumbering Horror - Cast Minion Despawn Timer, Uncommon, Spirit Particles (purple) on Spawn'),
 -- Ghoul Berserker 16141 - creature_spell_list (Recheck Timers)
 ('1614101','16141','6','0','100','0','0','0','0','0','0','0','11','28032','15','2','0','0','0','0','0','0','0','0','Ghoul Berserker - Cast Zap Crystal on Death'),
 ('1614102','16141','8','0','100','1','17680','-1','0','0','0','0','41','3000','0','0','0','0','0','0','0','0','0','0','Ghoul Berserker - Delayed Despawn on Spirit Spawn-out Spellhit'),
