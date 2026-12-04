@@ -367,13 +367,14 @@ function check_core_folders()
   true
 }
 
-# try to found CORE_PATH in current folder and parents folders.
-# will not search in root folder to avoid too much time for find
-# also limit search to 5 subfolder to not go too deep
-# if it fail CORE_PATH will remain empty
+# try to find CORE_PATH in the folders next to the current folder.
+# only the parent folder is listed: a deeper or higher search reads
+# whole folder trees, which is slow and makes OneDrive download the
+# files kept online
+# if it fails CORE_PATH will remain empty
 function try_set_core_path()
 {
-  currentFolder=$(pwd)
+  local parentFolder=$(dirname "$(pwd)")
 
   if [[ "$CORE_PATH" != "" ]]; then
     true
@@ -381,18 +382,14 @@ function try_set_core_path()
   fi
 
   IFS=$'\n'
-  #avoid searchinig in entire root
-  while [[ "$currentFolder" != "/" ]]; do
-    for foundfolder in $(find "$currentFolder" -mindepth 1 -maxdepth 5 -iname "*$DEFAULT_CORE_FOLDER*" -type d 2> /dev/null)
-    do
-      if [[ "$foundfolder" != "" ]]; then
-        if check_core_folders "$foundfolder"; then
-          CORE_PATH="${foundfolder}"
-          break
-        fi
+  for foundfolder in $(find "$parentFolder" -mindepth 1 -maxdepth 1 -iname "*$DEFAULT_CORE_FOLDER*" -type d 2> /dev/null)
+  do
+    if [[ "$foundfolder" != "" ]]; then
+      if check_core_folders "$foundfolder"; then
+        CORE_PATH="${foundfolder}"
+        break
       fi
-    done
-    currentFolder=$(dirname "$currentFolder")
+    fi
   done
   IFS="$OLDIFS"
 
