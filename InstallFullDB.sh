@@ -2195,7 +2195,6 @@ function build_backup_filename()
 # valid dbname: WORLD, CHAR, REALM, LOGS
 function backup_create()
 {
-  clear
   check_dbs_accessibility
   local compress=${2:-true}
   local filename=""
@@ -2210,7 +2209,7 @@ function backup_create()
   esac
 
   if ! build_backup_filename $1; then
-    echo ">>> ERROR: Unable to generate backup file name, some core version unavailable?"
+    echo ">>> ERROR: Unable to read '$dbname' core version, backup aborted!"
     false
     return
   fi
