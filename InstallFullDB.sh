@@ -2118,7 +2118,7 @@ function print_last_backup_list()
     local fName=$(basename "$currFile")
     echo "$fName"
     ((count++))
-  done < <(printf '%s\n' backups/${EXPANSION_LC}-db_*.gz | sort -zVr)
+  done < <(printf '%s\n' backups/${EXPANSION_LC}-db_*.gz | sort -Vr)
   IFS="$OLDIFS"
 
   if [[ count -le 1 ]]; then
@@ -2393,7 +2393,7 @@ function backup_restore_all_last()
       break;
     fi
 
-  done < <(printf '%s\n' backups/${EXPANSION_LC}-db_*.gz | sort -zVr)
+  done < <(printf '%s\n' backups/${EXPANSION_LC}-db_*.gz | sort -Vr)
   IFS="$OLDIFS"
 
   for filename in "${filenames[@]}"; do
@@ -2430,7 +2430,7 @@ function backup_restore()
     echo "> ${count}) $fName"
     filenames+=("$currFile")
     ((count++))
-  done < <(printf '%s\n' backups/${EXPANSION_LC}-db_${1}_*.gz | sort -zVr)
+  done < <(printf '%s\n' backups/${EXPANSION_LC}-db_${1}_*.gz | sort -Vr)
   IFS="$OLDIFS"
   echo "> 9) Go to previous menu"
 
