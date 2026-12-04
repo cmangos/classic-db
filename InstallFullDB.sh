@@ -2771,7 +2771,6 @@ function auto_script_create_all()
   show_mysql_settings
 
   if [[ "$3" != "DeleteAll" ]]; then
-    clear
     if ! are_you_sure "DeleteAll"; then
       false
       return
@@ -2833,7 +2832,6 @@ function auto_script_create_all_db_and_user()
   show_mysql_settings
 
   if [[ "$3" != "DeleteAll" ]]; then
-    clear
     if ! are_you_sure "DeleteAll"; then
       false
       return
