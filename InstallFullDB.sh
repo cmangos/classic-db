@@ -1803,7 +1803,10 @@ function create_and_fill_world_db()
 
   if [[ "${STATUS_WORLD_DB_FOUND}" = true ]]; then
     if [ ! -z $DB_WORLDDB_VERSION ]; then
-      backup_create "WORLD"
+      if ! backup_create "WORLD"; then
+        false
+        return
+      fi
     fi
   fi
 
@@ -1836,7 +1839,10 @@ function create_and_fill_char_db()
   fi
 
   if [ "${STATUS_CHAR_DB_FOUND}" = true ] && [ ! -z $DB_CHARDB_VERSION ]; then
-    backup_create "CHAR"
+    if ! backup_create "CHAR"; then
+      false
+      return
+    fi
   fi
 
   create_database "CHAR"
@@ -1862,7 +1868,10 @@ function create_and_fill_realm_db()
   fi
 
   if [ "${STATUS_REALM_DB_FOUND}" = true ] && [ ! -z $DB_REALMDB_VERSION ]; then
-    backup_create "REALM"
+    if ! backup_create "REALM"; then
+      false
+      return
+    fi
   fi
 
   create_database "REALM"
