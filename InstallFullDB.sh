@@ -90,6 +90,8 @@ FORCE_WAIT="${FORCE_WAIT_DEFAULT}"
 
 #possible search folder for core path
 DEFAULT_CORE_FOLDER="$EXPANSION_LC"
+# core folder name used by the installation guide, checked last
+GUIDE_CORE_FOLDER="mangos"
 
 # download backup address
 LAST_BACKUP_ADR="https://github.com/cmangos/${EXPANSION_LC}-db/releases/download/latest/${EXPANSION_LC}-all-backups.tar.gz"
@@ -368,6 +370,7 @@ function check_core_folders()
 }
 
 # try to find CORE_PATH in the folders next to the current folder.
+# a folder named after the expansion is preferred to GUIDE_CORE_FOLDER
 # only the parent folder is listed: a deeper or higher search reads
 # whole folder trees, which is slow and makes OneDrive download the
 # files kept online
@@ -392,6 +395,13 @@ function try_set_core_path()
     fi
   done
   IFS="$OLDIFS"
+
+  if [[ "$CORE_PATH" = "" ]] && check_core_folders "$parentFolder/$GUIDE_CORE_FOLDER"; then
+    # the guide folder name does not tell the expansion: check the core project name
+    if grep -qF "project(CMaNGOS_${EXPANSION})" "$parentFolder/$GUIDE_CORE_FOLDER/CMakeLists.txt" 2> /dev/null; then
+      CORE_PATH="$parentFolder/$GUIDE_CORE_FOLDER"
+    fi
+  fi
 
   if [[ "$CORE_PATH" != "" ]]; then
     true
