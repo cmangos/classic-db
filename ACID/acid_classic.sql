@@ -1370,10 +1370,9 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1439001','14390','11','0','100','0','0','0','0','0','0','0','57','2','25','0','0','0','0','0','0','0','0','0','Expeditionary Mountaineer - Enable Range Mode on Spawn'),
 ('1439002','14390','2','0','100','0','15','0','0','0','0','0','25','0','0','0','1','1150','0','0','0','0','0','0','Expeditionary Mountaineer - Flee at 15% HP'),
 ('1439003','14390','9','0','100','1025','5','30','2300','3900','0','0','11','6660','1','256','0','0','0','0','0','0','0','0','Expeditionary Mountaineer - Cast Shoot'),
--- Expeditionary Priest 14393
+-- Expeditionary Priest 14393 - creature_spell_list, Heal timers guessed
 ('1439301','14393','11','0','100','0','0','0','0','0','0','0','57','2','35','0','0','0','0','0','0','0','0','0','Expeditionary Priest - Enable Range Mode on Spawn'),
 ('1439302','14393','2','0','100','0','15','0','0','0','0','0','25','0','0','0','1','1150','0','0','0','0','0','0','Expeditionary Priest - Flee at 15% HP'),
-('1439303','14393','9','0','100','1025','0','30','3100','4800','0','0','11','9734','1','256','0','0','0','0','0','0','0','0','Expeditionary Priest - Cast Holy Smite'),
 -- Mor'zul Bloodbringer (14436) - NSR
 -- Gorzeeki Wildeyes (14437) - NSR
 -- Franklin the Friendly (14529) - npc_klinfran
