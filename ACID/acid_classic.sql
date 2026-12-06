@@ -3335,11 +3335,8 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Tormek Stoneriver 16009
 -- Deliana 16013
 ('1601301','16013','11','0','100','0','0','0','0','0','0','0','57','2','35','0','0','0','0','0','0','0','0','0','Deliana - Enable Range Mode on Spawn'),
-('1601302','16013','9','0','100','1025','0','40','3000','4000','0','0','11','15228','1','256','0','0','0','0','0','0','0','0','Deliana - Cast Fireball'),
+('1601302','16013','9','0','100','1025','0','40','3000','4000','0','0','11','15228','1','256','0','0','0','0','0','0','0','0','Deliana - Cast Fireball');
 -- Garel Redrock 16070
--- Festival Loremaster 16817
--- Ironforge Firebreather
-('1704801','17048','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Ironforge Firebreather - Cast Firebreath');
 
 
 
@@ -4618,8 +4615,6 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Aristan Mottar 16105
 -- Evert Sorisam 16106
 -- Lieutenant Orrin (16478) - NSR
--- Midsummer Firebreather 17038
-('1703801','17038','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','SW Firebreather Firebreath Cast'),
 -- Squire Rowe 17804 - npc_squire_rowe
 
 
@@ -6228,8 +6223,6 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Auctioneer Naxxremis 15683
 -- Auctioneer Tricket 15684
 -- Auctioneer Rhyker 15686
--- Midsummer Fireeater
-('1705101','17051','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','UC Fireeater Firebreath Cast'),
 
 
 
@@ -11021,9 +11014,6 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Argent Dawn Priest 16436
 -- Lieutenant Dagel 16493
 -- Argent Outfitter 16787
--- Festival Talespinner 16818
--- Orgrimmar Fireeater
-('1704101','17041','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Org Fireeater Firebreath Cast'),
 -- Hellfire Combat Dummy 17059
 -- Ambassador Dawnsinger 17098
 
@@ -12442,9 +12432,6 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1443202','14432','2','0','100','0','15','0','0','0','0','0','25','0','0','0','1','1150','0','0','0','0','0','0','Threggil - Flee at 15% HP'),
 -- Elder Bladeleaf 15595
 -- Forest Wisp 15624
--- Festival Loremaster 16817
--- Darnassus Firebreather
-('1704901','17049','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Darn Firebreather Firebreath Cast'),
 
 
 
@@ -13334,8 +13321,6 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Rumstag Proudstrider 14728
 -- Maxima Blastenheimer 15303
 -- Horde Warbringer 15350
--- Midsummer Fireeater
-('1705001','17050','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','TB Fireeater Firebreath Cast'),
 
 
 
@@ -20057,9 +20042,25 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- =======================
 -- Midsummer Fire Festival
 -- =======================
+-- Midsummer Bonfire 16592
 -- Midsummer Celebrant 16781
 ('1678101','16781','1','0','100','1','0','20000','5000','20000','0','0','5','1','0','0','0','0','0','0','0','0','0','0','Midsummer Celebrant - Talk Emote'),
-('1678102','16781','1','0','100','1','0','60000','5000','60000','0','0','5','4','0','0','0','0','0','0','0','0','0','0','Midsummer Celebrant - Cheer Emote');
+('1678102','16781','1','0','100','1','0','60000','5000','60000','0','0','5','4','0','0','0','0','0','0','0','0','0','0','Midsummer Celebrant - Cheer Emote'),
+-- Festival Loremaster 16817
+-- Festival Talespinner 16818
+-- Stormwind Firebreather 17038
+('1703801','17038','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Stormwind Firebreather - Cast Holiday Breath of Fire, Effect (NPC)'),
+-- Orgrimmar Fireeater 17041
+('1704101','17041','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Orgrimmar Fireeater - Cast Holiday Breath of Fire, Effect (NPC)'),
+-- Ironforge Firebreather 17048
+('1704801','17048','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Ironforge Firebreather - Cast Holiday Breath of Fire, Effect (NPC)'),
+-- Darnassus Firebreather 17049
+('1704901','17049','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Darnassus Firebreather - Cast Holiday Breath of Fire, Effect (NPC)'),
+-- Thunder Bluff Fireeater 17050
+('1705001','17050','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Thunder Bluff Fireeater - Cast Holiday Breath of Fire, Effect (NPC)'),
+-- Undercity Fireeater 17051
+('1705101','17051','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Undercity Fireeater - Cast Holiday Breath of Fire, Effect (NPC)');
+
 
 
 -- =======================================================
