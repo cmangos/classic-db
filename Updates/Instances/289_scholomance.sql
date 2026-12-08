@@ -786,9 +786,16 @@ INSERT INTO `dbscripts_on_go_use` (`id`, `delay`, `command`, `datalong`, `datalo
 (@OGUID+9, 0, 12, @OGUID+10, 600, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, ''),
 (@OGUID+9, 5000, 10, 10506, 900000, 0, 0, 0, 0, 0, 0, 0, 0, 309.65, 93.47, 101.66, 0.03, '');
 
-DELETE FROM `dbscripts_on_go_template_use` WHERE `id` = 175617;
+DELETE FROM `dbscripts_on_go_template_use` WHERE `id` IN (175611,175612,175613,175614,175615,175617,175618);
 INSERT INTO `dbscripts_on_go_template_use` (`id`, `delay`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
-(175617,5000,11,@OGUID+49,0,0,0,0,0x04,0,0,0,0,0,0,0,0,'Open Door (177370)');
+(175611,0,27,4,0,0,0,0,0x02,0,0,0,0,0,0,0,0,'Iron Gate - set no-interact'),
+(175612,0,27,4,0,0,0,0,0x02,0,0,0,0,0,0,0,0,'Iron Gate - set no-interact'),
+(175613,0,27,4,0,0,0,0,0x02,0,0,0,0,0,0,0,0,'Iron Gate - set no-interact'),
+(175614,0,27,4,0,0,0,0,0x02,0,0,0,0,0,0,0,0,'Iron Gate - set no-interact'),
+(175615,0,27,4,0,0,0,0,0x02,0,0,0,0,0,0,0,0,'Iron Gate - set no-interact'),
+(175617,0,27,4,0,0,0,0,0x02,0,0,0,0,0,0,0,0,'Iron Gate - set no-interact'),
+(175617,5000,11,@OGUID+49,0,0,0,0,0x04,0,0,0,0,0,0,0,0,'Open Door (177370)'),
+(175618,0,27,4,0,0,0,0,0x02,0,0,0,0,0,0,0,0,'Iron Gate - set no-interact');
 
 DELETE FROM dbscripts_on_event WHERE id IN (5438,5439);
 INSERT INTO `dbscripts_on_event` (`id`, `delay`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES

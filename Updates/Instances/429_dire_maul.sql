@@ -3571,7 +3571,11 @@ INSERT INTO `dbscripts_on_creature_death` (`id`, `delay`, `command`, `datalong`,
 
 -- INSERT INTO `dbscripts_on_go_use` (`id`, `delay`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
 
--- INSERT INTO `dbscripts_on_go_template_use` (`id`, `delay`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
+INSERT INTO `dbscripts_on_go_template_use` (`id`, `delay`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
+(177217, 0, 27, 4, 0, 0, 0, 0, 0x02, 0, 0, 0, 0, 0, 0, 0, 0, 'Gordok Inner Door - set no-interact'),
+(177221, 0, 27, 4, 0, 0, 0, 0, 0x02, 0, 0, 0, 0, 0, 0, 0, 0, 'Warpwood Door - set no-interact'),
+(179549, 0, 27, 4, 0, 0, 0, 0, 0x02, 0, 0, 0, 0, 0, 0, 0, 0, 'North Library Door - set no-interact'),
+(179550, 0, 27, 4, 0, 0, 0, 0, 0x02, 0, 0, 0, 0, 0, 0, 0, 0, 'West Library Door - set no-interact');
 
 DELETE FROM `dbscripts_on_creature_movement` WHERE `id` IN (1144401,1144801,1144802,1303601,1424101,1149201,1149202,1432501,1435301,1435307,1435308,1435401,1435402,1435101,1435102,1448201);
 DELETE FROM `dbscripts_on_creature_movement` WHERE `id` IN (1450004,1450005,1450006,1450007,1450008); -- 1450001-1450003 used in Scholomance file
