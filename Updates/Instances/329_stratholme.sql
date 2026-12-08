@@ -2125,13 +2125,13 @@ INSERT INTO `dbscripts_on_creature_movement` (`id`, `delay`, `priority`, `comman
 (1041801, 90000, 1, 26, 0, 0, 0, 10391, 80, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Crimson Guardsman (Scarlet Bastion Attack) - Attack'),
 (1041801, 135000, 0, 10, 10390, 600000, 0, 0, 0, 8, 0, 0, 0, 0, 3645.58, -3209.03, 129.123, 1.27409, 'Crimson Guardsman (Scarlet Bastion Attack) - Spawn Skeletal Guardian'),
 (1041801, 135000, 1, 26, 0, 0, 0, 10390, 80, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Crimson Guardsman (Scarlet Bastion Attack) - Attack'),
-(1041802, 0, 0, 10, 10390, 600000, 0, 0, 0, 8, 0, 0, 0, 0, 3698.47, -3179.32, 127.9, 0, 'Crimson Guardsman (Scarlet Bastion Attack) - Spawn Skeletal Guardian'),
+(1041802, 0, 0, 10, 10390, 600000, 0, 0, 0, 8, 0, 0, 0, 0, 3698.47, -3197.32, 127.892, 2.16421, 'Crimson Guardsman (Scarlet Bastion Attack) - Spawn Skeletal Guardian'),
 (1041802, 0, 1, 26, 0, 0, 0, 10390, 80, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Crimson Guardsman (Scarlet Bastion Attack) - Attack'),
-(1041802, 45000, 0, 10, 10391, 600000, 0, 0, 0, 8, 0, 0, 0, 0, 3705.17, -3168.02, 127.74, 0, 'Crimson Guardsman (Scarlet Bastion Attack) - Spawn Skeletal Berserker'),
+(1041802, 45000, 0, 10, 10391, 600000, 0, 0, 0, 8, 0, 0, 0, 0, 3705.17, -3168.02, 127.74, 5.48033, 'Crimson Guardsman (Scarlet Bastion Attack) - Spawn Skeletal Berserker'),
 (1041802, 45000, 1, 26, 0, 0, 0, 10391, 80, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Crimson Guardsman (Scarlet Bastion Attack) - Attack'),
-(1041802, 90000, 0, 10, 10391, 600000, 0, 0, 0, 8, 0, 0, 0, 0, 3698.47, -3179.32, 127.9, 0, 'Crimson Guardsman (Scarlet Bastion Attack) - Spawn Skeletal Berserker'),
+(1041802, 90000, 0, 10, 10391, 600000, 0, 0, 0, 8, 0, 0, 0, 0, 3698.47, -3197.32, 127.892, 2.16421, 'Crimson Guardsman (Scarlet Bastion Attack) - Spawn Skeletal Berserker'),
 (1041802, 90000, 1, 26, 0, 0, 0, 10391, 80, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Crimson Guardsman (Scarlet Bastion Attack) - Attack'),
-(1041802, 135000, 0, 10, 10390, 600000, 0, 0, 0, 8, 0, 0, 0, 0, 3705.17, -3168.02, 127.74, 0, 'Crimson Guardsman (Scarlet Bastion Attack) - Spawn Skeletal Guardian'),
+(1041802, 135000, 0, 10, 10390, 600000, 0, 0, 0, 8, 0, 0, 0, 0, 3705.17, -3168.02, 127.74, 5.48033, 'Crimson Guardsman (Scarlet Bastion Attack) - Spawn Skeletal Guardian'),
 (1041802, 135000, 1, 26, 0, 0, 0, 10390, 80, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Crimson Guardsman (Scarlet Bastion Attack) - Attack');
 
 -- INSERT INTO `dbscripts_on_creature_death` (`id`, `delay`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
