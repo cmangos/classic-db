@@ -11476,6 +11476,8 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Tauren Rifleman 15855
 -- Tauren Primalist 15856
 -- Stormwind Cavalryman 15857
+('1585701','15857','0','0','100','1025','0','20000','6000','30000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Stormwind Cavalryman - Cast Mortal Strike'),
+('1585702','15857','0','0','100','1025','1000','20000','6000','30000','0','0','11','15754','1','0','0','0','0','0','0','0','0','0','Stormwind Cavalryman - Cast Cleave'),
 -- Stormwind Infantryman 15858
 -- Stormwind Archmage 15859
 -- Kaldorei Marksman 15860
