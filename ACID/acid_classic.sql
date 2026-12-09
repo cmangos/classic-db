@@ -11471,6 +11471,8 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Jonathan the Revelator 15693
 -- Squire Leoren Mal'derath 15722
 -- Orgrimmar Elite Cavalryman 15854
+('1585401','15854','0','0','100','1025','0','20000','6000','30000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Orgrimmar Elite Cavalryman - Cast Mortal Strike'),
+('1585402','15854','0','0','100','1025','1000','20000','6000','30000','0','0','11','15754','1','0','0','0','0','0','0','0','0','0','Orgrimmar Elite Cavalryman - Cast Cleave'),
 -- Tauren Rifleman 15855
 -- Tauren Primalist 15856
 -- Stormwind Cavalryman 15857
@@ -11478,6 +11480,8 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Stormwind Archmage 15859
 -- Kaldorei Marksman 15860
 -- Ironforge Cavalryman 15862
+('1586201','15862','0','0','100','1025','0','20000','6000','30000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Ironforge Cavalryman - Cast Mortal Strike'),
+('1586202','15862','0','0','100','1025','1000','20000','6000','30000','0','0','11','15754','1','0','0','0','0','0','0','0','0','0','Ironforge Cavalryman - Cast Cleave'),
 -- High Commander Lynore Windstryke 15866
 ('1586601','15866','0','0','100','1025','0','15000','20000','40000','0','0','11','35205','15','0','0','0','0','0','0','0','0','0','High Commander Lynore Windstryke - Cast Vanish'),
 ('1586602','15866','0','0','100','1025','1000','10000','60000','70000','0','0','11','6434','15','0','0','0','0','0','0','0','0','0','High Commander Lynore Windstryke - Cast Slice and Dice'),
