@@ -11481,6 +11481,8 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1586804','15868','0','0','100','1025','3000','9000','6000','12000','0','0','11','20684','1','0','0','0','0','0','0','0','0','0','Highlord Leoric Von Zeldig - Cast Cleave'),
 -- Malagav the Tactician 15869
 -- Duke August Foehammer 15870
+('1587001','15870','0','0','100','1025','0','10000','6000','48000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Duke August Foehammer - Cast Mortal Strike'),
+('1587002','15870','0','0','100','1025','0','20000','6000','48000','0','0','11','15754','1','0','0','0','0','0','0','0','0','0','Duke August Foehammer - Cast Cleave'),
 -- Sergeant Carnes 15903
 ('1590301','15903','30','0','100','1','5','15443','0','0','0','0','53','53','0','0','0','0','0','0','0','0','0','0','Sergeant Carnes - START_RELAY_SCRIPT on Receive AI Event Custom A'),
 ('1590302','15903','30','0','100','1','8','15449','0','0','0','0','55','10','0','0','0','0','0','0','0','0','0','0','Sergeant Carnes - Attack source on Receive AI Event Custom C'),
