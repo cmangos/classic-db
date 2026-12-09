@@ -11474,6 +11474,9 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Kaldorei Marksman 15860
 -- Ironforge Cavalryman 15862
 -- High Commander Lynore Windstryke 15866
+('1586601','15866','0','0','100','1025','0','15000','20000','40000','0','0','11','35205','15','0','0','0','0','0','0','0','0','0','High Commander Lynore Windstryke - Cast Vanish'),
+('1586602','15866','0','0','100','1025','1000','10000','60000','70000','0','0','11','6434','15','0','0','0','0','0','0','0','0','0','High Commander Lynore Windstryke - Cast Slice and Dice'),
+('1586603','15866','0','0','100','1025','1000','10000','4000','12000','0','0','11','15692','1','0','0','0','0','0','0','0','0','0','High Commander Lynore Windstryke - Cast Eviscerate'),
 -- Highlord Leoric Von Zeldig 15868
 ('1586801','15868','11','0','100','0','0','0','0','0','0','0','11','8990','0','34','11','18943','0','34','0','0','0','0','Highlord Leoric Von Zeldig - Cast Retribution Aura, Double Attack on Spawn'),
 ('1586802','15868','0','0','100','1025','20000','80000','20000','60000','0','0','11','15062','0','2','0','0','0','0','0','0','0','0','Highlord Leoric Von Zeldig - Cast Shield Wall'),
