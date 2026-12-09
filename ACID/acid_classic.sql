@@ -1414,7 +1414,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1237802','12378','0','0','100','1025','4000','12000','10000','20000','0','0','11','13748','1','0','0','0','0','0','0','0','0','0','Damned Soul - Cast Arcane Bolt'),
 ('1237803','12378','0','0','100','1281','0','0','3000','4000','0','0','11','20825','1','256','0','0','0','0','0','0','0','0','Damned Soul - Cast Shadow Bolt (Range Mode)'),
 ('1237804','12378','0','0','100','1537','0','0','5000','10000','0','0','11','20825','1','256','0','0','0','0','0','0','0','0','Damned Soul - Cast Shadow Bolt (Melee Mode)'),
--- Unliving Caretaker 12379 - s.11976 classic only
+-- Unliving Caretaker 12379 - s.11976 classic only, Enrage on friend death only in combat guessed
 ('1237901','12379','0','0','100','1025','3000','5000','8000','10000','0','0','11','11976','1','0','0','0','0','0','0','0','0','0','Unliving Caretaker - Cast Debilitating Strike'),
 ('1237902','12379','30','1','100','0','5','12380','0','0','0','0','11','8599','0','0','1','1151','0','0','0','0','0','0','Unliving Caretaker - Cast Enrage on Receiving Unliving Resident AI_EVENT_CUSTOM_EVENTAI_A (Phase 1)'),
 ('1237903','12379','4','0','100','0','0','0','0','0','0','0','22','1','0','0','0','0','0','0','0','0','0','0','Unliving Caretaker - Set Phase 1 on Aggro'),
@@ -9804,7 +9804,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('715602','7156','2','0','100','1024','50','0','0','0','0','0','39','25','0','0','1','1064','0','0','0','0','0','0','Deadwood Den Watcher - Call For Help, Emote at 50% HP'),
 ('715603','7156','0','0','100','1025','4000','11000','12000','15000','0','0','11','13583','4','32','0','0','0','0','0','0','0','0','Deadwood Den Watcher - Cast Curse of Deadwood'),
 ('715604','7156','6','0','100','0','0','0','0','0','0','0','45','5','25','0','0','0','0','0','0','0','0','0','Deadwood Den Watcher - Send AI_EVENT_CUSTOM_EVENTAI_A on Death'),
--- Deadwood Avenger 7157
+-- Deadwood Avenger 7157 - Enrage on friend death only in combat guessed
 ('715701','7157','0','0','100','1025','4000','11000','12000','15000','0','0','11','13583','4','32','0','0','0','0','0','0','0','0','Deadwood Avenger - Cast Curse of Deadwood'),
 ('715702','7157','30','1','100','0','5','7155','0','0','0','0','11','8599','0','0','1','1151','0','0','0','0','0','0','Deadwood Avenger - Cast Enrage on Receiving Deadwood Pathfinder AI_EVENT_CUSTOM_EVENTAI_A (Phase 1)'),
 ('715703','7157','30','1','100','0','5','7156','0','0','0','0','11','8599','0','0','1','1151','0','0','0','0','0','0','Deadwood Avenger - Cast Enrage on Receiving Deadwood Den Watcher AI_EVENT_CUSTOM_EVENTAI_A (Phase 1)'),
