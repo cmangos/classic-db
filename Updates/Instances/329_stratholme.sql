@@ -1626,31 +1626,35 @@ INSERT INTO `game_event_gameobject` (`guid`, `event`) VALUES
 -- ============
 
 INSERT INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flags`) VALUES
-(@SGGUID+1, 'Stratholme - Group 001 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+2, 'Stratholme - Group 002 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+3, 'Stratholme - Group 003 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+4, 'Stratholme - Group 004 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+5, 'Stratholme - Group 005 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+6, 'Stratholme - Group 006 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+7, 'Stratholme - Group 007 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+8, 'Stratholme - Group 008 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+9, 'Stratholme - Group 009 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+10, 'Stratholme - Group 010 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+11, 'Stratholme - Group 011 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+12, 'Stratholme - Group 012 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+13, 'Stratholme - Group 013 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+14, 'Stratholme - Group 014 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+15, 'Stratholme - Group 015 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+16, 'Stratholme - Group 016 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+17, 'Stratholme - Group 017 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+18, 'Stratholme - Group 018 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+19, 'Stratholme - Group 019 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+20, 'Stratholme - Group 020 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+21, 'Stratholme - Group 021 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+22, 'Stratholme - Group 022 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+23, 'Stratholme - Group 023 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3)', 0, 7, 0, 0),
-(@SGGUID+24, 'Stratholme - Group 024 - Skeletal Guardian/Skeletal Berserker (5)', 0, 5, 0, 0);
+(@SGGUID+1, 'Stratholme - Group 001 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+2, 'Stratholme - Group 002 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+3, 'Stratholme - Group 003 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+4, 'Stratholme - Group 004 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+5, 'Stratholme - Group 005 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+6, 'Stratholme - Group 006 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+7, 'Stratholme - Group 007 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+8, 'Stratholme - Group 008 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+9, 'Stratholme - Group 009 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+10, 'Stratholme - Group 010 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+11, 'Stratholme - Group 011 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+12, 'Stratholme - Group 012 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+13, 'Stratholme - Group 013 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+14, 'Stratholme - Group 014 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+15, 'Stratholme - Group 015 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+16, 'Stratholme - Group 016 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+17, 'Stratholme - Group 017 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+18, 'Stratholme - Group 018 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+19, 'Stratholme - Group 019 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+20, 'Stratholme - Group 020 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+21, 'Stratholme - Group 021 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+22, 'Stratholme - Group 022 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+23, 'Stratholme - Group 023 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
+(@SGGUID+24, 'Stratholme - Group 024 - Skeletal Guardian/Skeletal Berserker (5 in total, 2-3 of each)', 0, 5, 0, 0);
 
+-- Groups 001-023 (7 spawns): MinCount fills 4 spawns first, with 2 Skeletal Berserkers and 2 Skeletal Guardians.
+-- Chance 4: each of the 3 spawns left is a Skeletal Guardian at 4% (MaxCount 3): a third one in about one group in nine (11.5%).
+-- The other spawns get a Ravaged or a Mangled Cadaver at even odds, 2-3 cadavers in total: hence MinCount 0 and MaxCount 3 for both.
+-- Group 024 (5 spawns): 2 Skeletal Guardians and 2 Skeletal Berserkers, the fifth spawn is either of them at even odds.
 INSERT INTO `spawn_group_entry` (`Id`, `Entry`, `MinCount`, `MaxCount`, `Chance`) VALUES
 (@SGGUID+1, 10381, 0, 3, 0), (@SGGUID+1, 10382, 0, 3, 0), (@SGGUID+1, 10390, 2, 3, 4), (@SGGUID+1, 10391, 2, 2, 0), -- Ravaged Cadaver, Mangled Cadaver, Skeletal Guardian, Skeletal Berserker
 (@SGGUID+2, 10381, 0, 3, 0), (@SGGUID+2, 10382, 0, 3, 0), (@SGGUID+2, 10390, 2, 3, 4), (@SGGUID+2, 10391, 2, 2, 0), -- Ravaged Cadaver, Mangled Cadaver, Skeletal Guardian, Skeletal Berserker
