@@ -247,23 +247,28 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Master Kang (7325) - NSR
 -- Carlo Aurelius (8309) - NSR
 -- Myrokos Silentform (13085) - NSR
--- Thanthaldis Snowgleam (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
-('1321701','13217','0','0','100','1025','5000','7000','8000','11000','0','0','11','19642','1','0','0','0','0','0','0','0','0','0','Thanthaldis Snowgleam - Cast Cleave'),
-('1321702','13217','0','0','100','1025','3000','5000','5000','7000','0','0','11','19644','1','0','0','0','0','0','0','0','0','0','Thanthaldis Snowgleam - Cast Strike'),
--- Jekyll Flandring (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
-('1321901','13219','0','0','80','1025','1000','1000','7000','7000','0','0','11','11567','1','0','0','0','0','0','0','0','0','0','Jekyll Flandring - Cast Heroic Strike'),
+-- Thanthaldis Snowgleam 13217 (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
+('1321701','13217','11','0','100','0','0','0','0','0','0','0','11','12787','0','34','0','0','0','0','0','0','0','0','Thanthaldis Snowgleam - Cast Thrash on Spawn'),
+('1321702','13217','0','0','100','1025','5000','10000','8000','11000','0','0','11','19642','1','0','0','0','0','0','0','0','0','0','Thanthaldis Snowgleam - Cast Cleave'),
+('1321703','13217','0','0','100','1025','3000','5000','5000','7000','0','0','11','19644','1','0','0','0','0','0','0','0','0','0','Thanthaldis Snowgleam - Cast Strike'),
+-- Jekyll Flandring 13219 (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
+('1321901','13219','11','0','100','0','0','0','0','0','0','0','11','12787','0','34','0','0','0','0','0','0','0','0','Jekyll Flandring - Cast Thrash on Spawn'),
+('1321902','13219','0','0','80','1025','1000','1000','7000','7000','0','0','11','11567','1','0','0','0','0','0','0','0','0','0','Jekyll Flandring - Cast Heroic Strike'),
+('1321903','13219','0','0','100','1025','5000','10000','8000','11000','0','0','11','19642','1','0','0','0','0','0','0','0','0','0','Jekyll Flandring - Cast Cleave'),
 -- The Abominable Greench (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
 ('1360201','13602','11','0','100','0','0','0','0','0','0','0','1','8888','0','0','0','0','0','0','0','0','0','0','The Abominable Greench - Yell on Spawn'),
 -- Strange Snowman (13636) - NSR
 -- Corporal Teeka Bloodsnarl (13776) - NSR
--- Sergeant Durgen Stormpike (13777) - NSR
+-- Sergeant Durgen Stormpike 13777
+('1377701','13777','11','0','100','0','0','0','0','0','0','0','11','5301','0','34','0','0','0','0','0','0','0','0','Sergeant Durgen Stormpike - Cast Defensive State (DND) on Spawn'),
 -- Prospector Stonehewer (13816) - NSR
 -- Voggah Deathgrip (13817) - NSR
 -- Warmaster Laggrond (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
 ('1384001','13840','0','0','100','1025','5000','7000','8000','11000','0','0','11','19642','1','0','0','0','0','0','0','0','0','0','Warmaster Laggrond - Cast Cleave'),
 -- Lieutenant Haggerdin (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
-('1384101','13841','0','0','100','1025','5000','7000','8000','11000','0','0','11','19130','1','0','0','0','0','0','0','0','0','0','Lieutenant Haggerdin - Cast Revenge'),
-('1384102','13841','0','0','100','1025','1000','4000','9000','14000','0','0','11','12169','0','0','0','0','0','0','0','0','0','0','Lieutenant Haggerdin - Cast Shield Block'),
+('1384101','13841','11','0','100','0','0','0','0','0','0','0','11','5301','0','34','0','0','0','0','0','0','0','0','Lieutenant Haggerdin - Cast Defensive State (DND) on Spawn'),
+('1384102','13841','0','0','100','1025','5000','7000','8000','11000','0','0','11','19130','1','0','0','0','0','0','0','0','0','0','Lieutenant Haggerdin - Cast Revenge'),
+('1384103','13841','0','0','100','1025','1000','4000','9000','14000','0','0','11','12169','0','0','0','0','0','0','0','0','0','0','Lieutenant Haggerdin - Cast Shield Block'),
 -- Gravis Slipknot (3.1.1 Official Data)
 ('1422101','14221','2','0','100','0','15','0','0','0','0','0','25','0','0','0','1','1150','0','0','0','0','0','0','Gravis Slipknot - Flee at 15% HP'),
 -- Araga (14222) - NSR
