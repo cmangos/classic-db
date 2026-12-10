@@ -12683,7 +12683,8 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Gesharahan 3398
 ('339801','3398','11','0','100','0','0','0','0','0','0','0','11','3417','0','34','0','0','0','0','0','0','0','0','Gesharahan - Cast Thrash on Spawn'),
 ('339802','3398','0','0','100','1025','10000','20000','60000 ','120000 ','0','0','11','3583','1','32','0','0','0','0','0','0','0','0','Gesharahan - Cast Deadly Poison'),
--- General Twinbraid 3414 - NSR
+-- General Twinbraid 3414
+('341401','3414','2','0','100','0','15','0','0','0','0','0','25','0','0','0','54','1150','0','0','0','0','0','0','General Twinbraid - Flee at 15% HP'),
 -- Savannah Huntress 3415 - NSR
 -- Savannah Matriarch 3416
 ('341601','3416','1','0','100','0','1000','1000','0','0','0','0','56','0','0','0','0','0','0','0','0','0','0','0','Savannah Matriarch - Despawn Guardians on OOC'),
