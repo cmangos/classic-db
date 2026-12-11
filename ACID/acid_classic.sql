@@ -8598,11 +8598,13 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Maraudine Bonepaw (4660) - NSR
 -- Gelkis Rumbler (4661) - NSR
 -- Magram Bonepaw (4662) - NSR
--- Burning Blade Augur 4663
+-- Burning Blade Augur 4663 - initial cheer timer guessed
 ('466301','4663','4','0','100','0','0','0','0','0','0','0','57','2','35','0','0','0','0','0','0','0','0','0','Burning Blade Augur - Enable Range Mode on Aggro'),
 ('466302','4663','2','0','100','1024','15','0','0','0','0','0','25','0','0','0','1','1150','0','0','0','0','0','0','Burning Blade Augur - Flee at 15% HP'),
 ('466303','4663','0','0','100','1025','3000','6000','15000','25000','0','0','11','6909','1','32','0','0','0','0','0','0','0','0','Burning Blade Augur - Cast Curse of Thorns'),
 ('466304','4663','9','0','100','1025','0','40','2400','3800','0','0','11','20807','1','256','0','0','0','0','0','0','0','0','Burning Blade Augur - Cast Shadow Bolt'),
+('466305','4663','30','0','100','0','5','4663','0','0','0','0','22','1','0','0','0','0','0','0','0','0','0','0','Burning Blade Augur - Set Phase 1 on Receive AI Event Custom A'),
+('466306','4663','1','1','100','1','39000','60000','39000','60000','0','0','5','71','0','0','0','0','0','0','0','0','0','0','Burning Blade Augur - Emote Cheer on OOC Timer (Phase 1)'),
 -- Burning Blade Reaver 4664
 ('466401','4664','0','0','100','1025','0','15000','1000','15000','0','0','11','8374','1','0','0','0','0','0','0','0','0','0','Burning Blade Reaver - Cast Arcing Smash'),
 -- Burning Blade Adept 4665
