@@ -413,7 +413,7 @@ function try_set_mysql_path()
   fi
 
   local foundMysqlPath=$(type -P "mysql" 2> /dev/null)
-  if [ foundMysqlPath != "" ]
+  if [[ "$foundMysqlPath" != "" ]]
   then
     MYSQL_PATH="$foundMysqlPath"
   else
