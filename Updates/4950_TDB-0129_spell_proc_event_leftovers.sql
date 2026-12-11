@@ -1,0 +1,31 @@
+-- spell_proc_event was integrated into spell_template
+-- https://github.com/cmangos/mangos-tbc/commit/d8d90de1987f79fcd1d9c7926d056c24f5b3433b
+-- https://github.com/cmangos/tbc-db/commit/f80ce118fd6e8acd513f01a050b6a5c1c32c2b00
+-- delete some leftover data - tbc
+-- Spell 37195 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 32065 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 35244 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 36659 listed in `spell_proc_event` doesn't have any useful data
+
+-- delete some leftover data - classic
+-- Spell 12289 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 12797 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 13754 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 14156 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 16850 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 17670 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 18096 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 18800 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 19228 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 19407 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 19552 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 20234 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 22007 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 23551 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 23721 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 24658 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 26119 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 26135 listed in `spell_proc_event` doesn't have any useful data
+-- Spell 28823 listed in `spell_proc_event` doesn't have any useful data
+DELETE FROM `spell_proc_event` WHERE `entry` IN (12289,12797,13754,14156,16850,17670,18096,18800,19228,19407,19552,20234,22007,23551,23721,24658,26119,26135,28823,37195,32065,35244,36659);
+
