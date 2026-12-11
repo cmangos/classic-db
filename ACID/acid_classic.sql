@@ -6144,7 +6144,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Apothecary Vallia 5731
 -- Apothecary Katrina 5732
 -- Apothecary Lycanus 5733
--- Apothecary Keever 5734 (Series of Random Says Need To Be Scripted)
+-- Apothecary Keever (5734) - NSR, scripted by the spawn relay of Caged Human Male 45218
 -- Caged Human Female - (COMMENTS HAVE EMOTES FOR Apothecary Keever)
 ('573501','5735','1','0','100','1','3000','8000','5000','10000','0','0','10','18','20','0','0','0','0','0','0','0','0','0','Caged Human Female - Random Emotes'),
 -- Caged Human Male (5736) - (COMMENTS HAVE EMOTES FOR Apothecary Keever)
