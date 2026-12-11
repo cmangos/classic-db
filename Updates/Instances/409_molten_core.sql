@@ -992,7 +992,7 @@ INSERT INTO `pool_gameobject` (`guid`, `pool_entry`, `chance`, `description`) VA
 
 INSERT INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flags`) VALUES
 (@GROUP_ID+0, 'The Molten Core - Lucifron', 0, 0, 0, 3),
-(@GROUP_ID+1, 'The Molten Core - Garr', 0, 0, 0, 3);
+(@GROUP_ID+1, 'The Molten Core - Garr', 0, 0, 0, 1); -- no respawn together: a respawning Firesworn would bring a dead Garr back; the link of the Firesworn to Garr brings them back on a wipe
 
 -- INSERT INTO `spawn_group_entry` (`Id`, `Entry`, `MinCount`, `MaxCount`, `Chance`) VALUES
 
