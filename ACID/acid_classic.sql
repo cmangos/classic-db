@@ -20049,17 +20049,17 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Festival Loremaster 16817
 -- Festival Talespinner 16818
 -- Stormwind Firebreather 17038
-('1703801','17038','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Stormwind Firebreather - Cast Holiday Breath of Fire, Effect (NPC)'),
+('1703801','17038','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Stormwind Firebreather - Cast Holiday - Breath of Fire Aura (NPC) on Spawn'),
 -- Orgrimmar Fireeater 17041
-('1704101','17041','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Orgrimmar Fireeater - Cast Holiday Breath of Fire, Effect (NPC)'),
+('1704101','17041','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Orgrimmar Fireeater - Cast Holiday - Breath of Fire Aura (NPC) on Spawn'),
 -- Ironforge Firebreather 17048
-('1704801','17048','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Ironforge Firebreather - Cast Holiday Breath of Fire, Effect (NPC)'),
+('1704801','17048','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Ironforge Firebreather - Cast Holiday - Breath of Fire Aura (NPC) on Spawn'),
 -- Darnassus Firebreather 17049
-('1704901','17049','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Darnassus Firebreather - Cast Holiday Breath of Fire, Effect (NPC)'),
+('1704901','17049','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Darnassus Firebreather - Cast Holiday - Breath of Fire Aura (NPC) on Spawn'),
 -- Thunder Bluff Fireeater 17050
-('1705001','17050','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Thunder Bluff Fireeater - Cast Holiday Breath of Fire, Effect (NPC)'),
+('1705001','17050','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Thunder Bluff Fireeater - Cast Holiday - Breath of Fire Aura (NPC) on Spawn'),
 -- Undercity Fireeater 17051
-('1705101','17051','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Undercity Fireeater - Cast Holiday Breath of Fire, Effect (NPC)');
+('1705101','17051','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Undercity Fireeater - Cast Holiday - Breath of Fire Aura (NPC) on Spawn');
 
 
 
