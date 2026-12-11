@@ -795,27 +795,27 @@ REPLACE INTO `creature_linking_template` (`entry`, `map`, `master_entry`, `flag`
 (10814, 229, 10363, 7, 0); -- Chromatic Elite Guard -> General Drakkisath
 
 INSERT INTO `creature` (`guid`, `id`, `map`, `position_x`, `position_y`, `position_z`, `orientation`, `spawntimesecsmin`, `spawntimesecsmax`, `spawndist`, `MovementType`) VALUES
-(@CGUID+1, 2110, 229, 57.878, -423.529, 44.183, 2.71643, 120, 120, 5, 1), -- Black Rat
-(@CGUID+2, 2110, 229, 94.9047, -368.988, 117.515, 0.482208, 120, 120, 5, 1), -- Black Rat
-(@CGUID+3, 2110, 229, 149.303, -262.18, 110.901, 1.94468, 120, 120, 5, 1), -- Black Rat
-(@CGUID+4, 2110, 229, 37.0828, -394.079, 48.6343, 3.63181, 120, 120, 5, 1), -- Black Rat
-(@CGUID+5, 2110, 229, 34.075, -374.541, 48.6548, 0.246422, 120, 120, 5, 1), -- Black Rat
-(@CGUID+6, 2110, 229, -31.4703, -373.27, 49.6087, 0.318198, 120, 120, 5, 1), -- Black Rat
-(@CGUID+7, 2110, 229, -55.0202, -326.92, 70.942, 1.63094, 120, 120, 5, 1), -- Black Rat
-(@CGUID+8, 2110, 229, 4.95625, -296.38, 110.945, 5.84245, 120, 120, 5, 1), -- Black Rat
-(@CGUID+9, 2110, 229, -13.4976, -342.71, 110.941, 2.8313, 120, 120, 5, 1), -- Black Rat
-(@CGUID+10, 4076, 229, 139.954, -340.737, 110.961, 0.868892, 120, 120, 5, 1), -- Roach
-(@CGUID+11, 4076, 229, 17.7903, -326.493, 110.943, 3.70002, 120, 120, 5, 1), -- Roach
-(@CGUID+12, 4076, 229, 168.071, -424.094, 110.472, 3.03863, 120, 120, 5, 1), -- Roach
-(@CGUID+13, 4076, 229, 72.3656, -408.384, 64.4311, 5.58505, 120, 120, 5, 1), -- Roach
-(@CGUID+14, 4076, 229, 148.746, -321.861, 110.94, 1.58655, 120, 120, 5, 1), -- Roach
-(@CGUID+15, 4076, 229, 155.793, -301.34, 110.655, 0.169371, 120, 120, 5, 1), -- Roach
-(@CGUID+16, 4076, 229, 81.0487, -363.022, 116.842, 2.21464, 120, 120, 5, 1), -- Roach
-(@CGUID+17, 4076, 229, 8.89274, -264.88, 110.943, 3.5286, 120, 120, 5, 1), -- Roach
-(@CGUID+18, 4076, 229, 28.6155, -291.079, 110.943, 2.3785, 120, 120, 5, 1), -- Roach
-(@CGUID+19, 4076, 229, -0.153835, -260.828, 110.943, 3.36014, 120, 120, 5, 1), -- Roach
-(@CGUID+20, 4076, 229, 135.851, -414.177, 110.472, 6.22106, 120, 120, 5, 1), -- Roach
-(@CGUID+21, 4076, 229, -16.0931, -392.404, 48.5157, 1.31929, 120, 120, 5, 1), -- Roach
+(@CGUID+1, 0, 229, 56.9, -421.0, 44.6, 2.54, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+2, 0, 229, 93.12, -368.81, 117.58, 0.634, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+3, 0, 229, 149.8, -263.8, 110.9, 1.005, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+4, 0, 229, 46.22, -394.34, 48.85, 0.873, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+5, 0, 229, 29.6, -376.2, 48.8, 6.143, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+6, 0, 229, -34.33, -374.21, 49.76, 2.64, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+7, 0, 229, -54.8, -329.8, 70.9, 0.91, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+8, 0, 229, 2.23, -295.09, 111.03, 1.963, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+9, 0, 229, -14.3, -342.2, 110.9, 2.54, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+10, 0, 229, 139.5, -342.4, 111.1, 3.958, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+11, 0, 229, 13.6, -331.1, 110.9, 1.857, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+12, 0, 229, 169.27, -424.22, 110.56, 3.473, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+13, 0, 229, 72.3656, -408.384, 64.4311, 5.58505, 120, 120, 0, 0), -- Black Rat or Roach
+(@CGUID+14, 0, 229, 150.4, -317.0, 110.73, 4.224, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+15, 0, 229, 154.54, -300.38, 110.73, 4.874, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+16, 0, 229, 84.9, -366.9, 117.1, 6.181, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+17, 0, 229, 16.5, -272.87, 111.03, 3.186, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+18, 0, 229, 33.72, -288.24, 111.03, 1.798, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+19, 0, 229, -7.3, -259.9, 110.9, 0.498, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+20, 0, 229, 134.65, -414.1, 110.56, 2.509, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+21, 0, 229, -18.1, -388.0, 48.7, 0.074, 120, 120, 10, 1), -- Black Rat or Roach
 (@CGUID+22, 9045, 229, 62.34, -506.72, 29.36, 4.82745, 10800, 10800, 0, 0), -- Scarshield Acolyte
 (@CGUID+23, 9045, 229, 62.11, -561.1, 30.79, 3.24, 10800, 10800, 0, 0), -- Scarshield Acolyte
 (@CGUID+24, 9045, 229, -52.6788, -585.094, 29.1909, 2.93307, 7200, 7200, 0, 0), -- Scarshield Acolyte
@@ -1394,9 +1394,77 @@ INSERT INTO `creature` (`guid`, `id`, `map`, `position_x`, `position_y`, `positi
 (@CGUID+597, 10899, 229, 140.98, -249.36, 110.95, 0.02, 1000000, 1000000, 0, 2), -- Goraluk Anvilcrack
 (@CGUID+598, 15560, 229, 31.5467, -401.319, 48.6986, 1.68414, 25, 25, 0, 0), -- Elder Stonefort
 (@CGUID+599, 16044, 229, -15.9034, -455.282, -18.6442, 3.15971, 450, 450, 0, 0), -- Mor Grayhoof Trigger
-(@CGUID+600, 16048, 229, 44.7101, -536.049, 110.936, 1.56143, 450, 450, 0, 0); -- Lord Valthalak Trigger
+(@CGUID+600, 16048, 229, 44.7101, -536.049, 110.936, 1.56143, 450, 450, 0, 0), -- Lord Valthalak Trigger
+(@CGUID+601, 0, 229, 92.8, -479.6, 116.9, 1.54, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+602, 0, 229, 102.4, -417.4, 111.3, 1.056, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+603, 0, 229, 22.2, -466.4, 110.9, 4.093, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+604, 0, 229, 50.2, -446.2, 27.4, 0.743, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+605, 0, 229, 64.0, -438.6, 64.4, 2.717, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+606, 0, 229, 91.5, -426.5, 111.0, 4.68, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+607, 0, 229, 147.2, -477.0, 116.9, 2.745, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+608, 0, 229, -37.34, -432.42, 31.88, 0.018, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+609, 0, 229, 17.5, -483.9, 110.9, 4.897, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+610, 0, 229, -199.7, -475.1, 87.4, 2.593, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+611, 0, 229, -187.2, -458.9, 87.4, 3.384, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+612, 0, 229, -164.9, -360.3, 64.5, 4.42, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+613, 0, 229, -167.4, -370.1, 64.5, 0.508, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+614, 0, 229, -114.2, -481.5, 24.3, 0.89, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+615, 0, 229, -98.0, -479.7, 24.2, 4.015, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+616, 0, 229, -97.8, -308.4, 71.0, 4.972, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+617, 0, 229, -90.6, -337.5, 71.0, 5.768, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+618, 0, 229, -77.9, -486.7, 77.9, 4.456, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+619, 0, 229, -76.5, -507.3, 79.6, 1.141, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+620, 0, 229, -53.88, -525.23, 29.27, 3.298, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+621, 0, 229, -53.6, -536.8, 29.2, 1.644, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+622, 0, 229, -44.9, -520.7, 87.5, 5.347, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+623, 0, 229, -38.0, -492.5, 90.7, 4.71, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+624, 0, 229, -8.4, -429.6, -18.9, 4.516, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+625, 0, 229, 16.2, -465.7, -18.5, 1.589, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+626, 0, 229, 21.2, -451.3, -18.9, 1.196, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+627, 0, 229, 26.1, -492.9, -18.7, 5.251, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+628, 0, 229, 27.0, -534.3, 110.9, 0.042, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+629, 0, 229, 40.5, -526.1, 110.9, 6.16, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+630, 0, 229, 50.0, -491.7, 28.9, 3.736, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+631, 0, 229, -127.2, -319.1, 71.0, 4.382, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+632, 0, 229, -62.6, -576.3, 29.2, 5.939, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+633, 0, 229, -55.2, -534.7, -19.1, 3.45, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+634, 0, 229, -51.2, -416.8, -18.9, 5.159, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+635, 0, 229, -45.1, -473.9, 77.9, 5.817, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+636, 0, 229, -44.6, -487.0, -18.8, 1.075, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+637, 0, 229, -40.24, -477.32, 16.11, 2.084, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+638, 0, 229, -40.3, -519.8, -18.8, 0.0, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+639, 0, 229, -34.77, -511.53, 29.26, 3.752, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+640, 0, 229, -32.5, -460.7, 16.5, 3.304, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+641, 0, 229, -29.8, -559.0, -18.8, 4.729, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+642, 0, 229, -28.9, -576.0, 29.2, 3.635, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+643, 0, 229, -19.4, -529.34, 29.26, 0.282, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+644, 0, 229, -10.7, -486.2, -18.8, 2.303, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+645, 0, 229, -3.6, -577.1, 29.2, 0.934, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+646, 0, 229, 45.9, -576.6, 30.6, 5.882, 120, 120, 10, 1), -- Black Rat or Roach
+(@CGUID+647, 0, 229, 69.5, -577.2, 30.6, 6.118, 120, 120, 10, 1); -- Black Rat or Roach
 
 INSERT INTO `creature_spawn_entry` (`guid`, `entry`) VALUES
+(@CGUID+1, 2110), (@CGUID+1, 4076), -- Black Rat, Roach
+(@CGUID+2, 2110), (@CGUID+2, 4076), -- Black Rat, Roach
+(@CGUID+3, 2110), (@CGUID+3, 4076), -- Black Rat, Roach
+(@CGUID+4, 2110), (@CGUID+4, 4076), -- Black Rat, Roach
+(@CGUID+5, 2110), (@CGUID+5, 4076), -- Black Rat, Roach
+(@CGUID+6, 2110), (@CGUID+6, 4076), -- Black Rat, Roach
+(@CGUID+7, 2110), (@CGUID+7, 4076), -- Black Rat, Roach
+(@CGUID+8, 2110), (@CGUID+8, 4076), -- Black Rat, Roach
+(@CGUID+9, 2110), (@CGUID+9, 4076), -- Black Rat, Roach
+(@CGUID+10, 2110), (@CGUID+10, 4076), -- Black Rat, Roach
+(@CGUID+11, 2110), (@CGUID+11, 4076), -- Black Rat, Roach
+(@CGUID+12, 2110), (@CGUID+12, 4076), -- Black Rat, Roach
+(@CGUID+13, 2110), (@CGUID+13, 4076), -- Black Rat, Roach
+(@CGUID+14, 2110), (@CGUID+14, 4076), -- Black Rat, Roach
+(@CGUID+15, 2110), (@CGUID+15, 4076), -- Black Rat, Roach
+(@CGUID+16, 2110), (@CGUID+16, 4076), -- Black Rat, Roach
+(@CGUID+17, 2110), (@CGUID+17, 4076), -- Black Rat, Roach
+(@CGUID+18, 2110), (@CGUID+18, 4076), -- Black Rat, Roach
+(@CGUID+19, 2110), (@CGUID+19, 4076), -- Black Rat, Roach
+(@CGUID+20, 2110), (@CGUID+20, 4076), -- Black Rat, Roach
+(@CGUID+21, 2110), (@CGUID+21, 4076), -- Black Rat, Roach
 (@CGUID+361, 9701), (@CGUID+361, 10177), -- Spire Scorpid, Spire Scarab
 (@CGUID+362, 9701), (@CGUID+362, 10177), -- Spire Scorpid, Spire Scarab
 (@CGUID+363, 9701), (@CGUID+363, 10177), -- Spire Scorpid, Spire Scarab
@@ -1416,7 +1484,54 @@ INSERT INTO `creature_spawn_entry` (`guid`, `entry`) VALUES
 (@CGUID+481, 9701), (@CGUID+481, 10177), -- Spire Scorpid, Spire Scarab
 (@CGUID+482, 9701), (@CGUID+482, 10177), -- Spire Scorpid, Spire Scarab
 (@CGUID+483, 9701), (@CGUID+483, 10177), -- Spire Scorpid, Spire Scarab
-(@CGUID+484, 9701), (@CGUID+484, 10177); -- Spire Scorpid, Spire Scarab
+(@CGUID+484, 9701), (@CGUID+484, 10177), -- Spire Scorpid, Spire Scarab
+(@CGUID+601, 2110), (@CGUID+601, 4076), -- Black Rat, Roach
+(@CGUID+602, 2110), (@CGUID+602, 4076), -- Black Rat, Roach
+(@CGUID+603, 2110), (@CGUID+603, 4076), -- Black Rat, Roach
+(@CGUID+604, 2110), (@CGUID+604, 4076), -- Black Rat, Roach
+(@CGUID+605, 2110), (@CGUID+605, 4076), -- Black Rat, Roach
+(@CGUID+606, 2110), (@CGUID+606, 4076), -- Black Rat, Roach
+(@CGUID+607, 2110), (@CGUID+607, 4076), -- Black Rat, Roach
+(@CGUID+608, 2110), (@CGUID+608, 4076), -- Black Rat, Roach
+(@CGUID+609, 2110), (@CGUID+609, 4076), -- Black Rat, Roach
+(@CGUID+610, 2110), (@CGUID+610, 4076), -- Black Rat, Roach
+(@CGUID+611, 2110), (@CGUID+611, 4076), -- Black Rat, Roach
+(@CGUID+612, 2110), (@CGUID+612, 4076), -- Black Rat, Roach
+(@CGUID+613, 2110), (@CGUID+613, 4076), -- Black Rat, Roach
+(@CGUID+614, 2110), (@CGUID+614, 4076), -- Black Rat, Roach
+(@CGUID+615, 2110), (@CGUID+615, 4076), -- Black Rat, Roach
+(@CGUID+616, 2110), (@CGUID+616, 4076), -- Black Rat, Roach
+(@CGUID+617, 2110), (@CGUID+617, 4076), -- Black Rat, Roach
+(@CGUID+618, 2110), (@CGUID+618, 4076), -- Black Rat, Roach
+(@CGUID+619, 2110), (@CGUID+619, 4076), -- Black Rat, Roach
+(@CGUID+620, 2110), (@CGUID+620, 4076), -- Black Rat, Roach
+(@CGUID+621, 2110), (@CGUID+621, 4076), -- Black Rat, Roach
+(@CGUID+622, 2110), (@CGUID+622, 4076), -- Black Rat, Roach
+(@CGUID+623, 2110), (@CGUID+623, 4076), -- Black Rat, Roach
+(@CGUID+624, 2110), (@CGUID+624, 4076), -- Black Rat, Roach
+(@CGUID+625, 2110), (@CGUID+625, 4076), -- Black Rat, Roach
+(@CGUID+626, 2110), (@CGUID+626, 4076), -- Black Rat, Roach
+(@CGUID+627, 2110), (@CGUID+627, 4076), -- Black Rat, Roach
+(@CGUID+628, 2110), (@CGUID+628, 4076), -- Black Rat, Roach
+(@CGUID+629, 2110), (@CGUID+629, 4076), -- Black Rat, Roach
+(@CGUID+630, 2110), (@CGUID+630, 4076), -- Black Rat, Roach
+(@CGUID+631, 2110), (@CGUID+631, 4076), -- Black Rat, Roach
+(@CGUID+632, 2110), (@CGUID+632, 4076), -- Black Rat, Roach
+(@CGUID+633, 2110), (@CGUID+633, 4076), -- Black Rat, Roach
+(@CGUID+634, 2110), (@CGUID+634, 4076), -- Black Rat, Roach
+(@CGUID+635, 2110), (@CGUID+635, 4076), -- Black Rat, Roach
+(@CGUID+636, 2110), (@CGUID+636, 4076), -- Black Rat, Roach
+(@CGUID+637, 2110), (@CGUID+637, 4076), -- Black Rat, Roach
+(@CGUID+638, 2110), (@CGUID+638, 4076), -- Black Rat, Roach
+(@CGUID+639, 2110), (@CGUID+639, 4076), -- Black Rat, Roach
+(@CGUID+640, 2110), (@CGUID+640, 4076), -- Black Rat, Roach
+(@CGUID+641, 2110), (@CGUID+641, 4076), -- Black Rat, Roach
+(@CGUID+642, 2110), (@CGUID+642, 4076), -- Black Rat, Roach
+(@CGUID+643, 2110), (@CGUID+643, 4076), -- Black Rat, Roach
+(@CGUID+644, 2110), (@CGUID+644, 4076), -- Black Rat, Roach
+(@CGUID+645, 2110), (@CGUID+645, 4076), -- Black Rat, Roach
+(@CGUID+646, 2110), (@CGUID+646, 4076), -- Black Rat, Roach
+(@CGUID+647, 2110), (@CGUID+647, 4076); -- Black Rat, Roach
 
 -- ===========
 -- GAMEOBJECTS
