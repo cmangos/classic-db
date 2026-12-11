@@ -1147,7 +1147,8 @@ INSERT INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flag
 (@SGUID + 03, 'The Deadmines - Tin Vein | Silver Vein (1) Ore 001', 1, 1, 0, 0),
 (@SGUID + 04, 'The Deadmines - Tin Vein | Silver Vein (1) Ore 002', 1, 1, 0, 0),
 
-(@SGUID + 102, 'The Deadmines - Box of Assorted Parts (19019)', 1, 6, 0, 0);
+(@SGUID + 102, 'The Deadmines - Box of Assorted Parts (19019)', 1, 6, 0, 32);
+-- Group 102, Flags 32 (0x20): an opened box is not replaced on another spot, its own spot spawns a box again after its respawn time.
 
 -- INSERT INTO `spawn_group_entry` (`Id`, `Entry`, `MinCount`, `MaxCount`, `Chance`) VALUES
 
