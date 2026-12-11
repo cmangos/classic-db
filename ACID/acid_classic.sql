@@ -1603,7 +1603,8 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Marleth Barleybrew (1375) - NSR
 -- Beldin Steelgrill (1376) - NSR
 -- Pilot Stonegear (1377) - NSR
--- Pilot Bellowfiz (1378) - NSR
+-- Pilot Bellowfiz 1378 - timer guessed
+('137801','1378','1','0','100','1','30000','90000','180000','300000','0','0','53','-137801','0','0','0','0','0','0','0','0','0','0','Pilot Bellowfiz - Start Random RP Script on OOC Timer'),
 -- Vagash -  (2.4.3 Official Data)
 ('138801','1388','0','0','100','1025','1800','3400','18500','24500','0','0','11','3143','1','0','0','0','0','0','0','0','0','0','Vagash - Cast Glacial Roar'),
 -- Frostmane Seer 1397 (2.4.3 Official Data)
