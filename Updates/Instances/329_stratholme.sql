@@ -1429,15 +1429,25 @@ INSERT INTO `spawn_group` (`Id`, `Name`, `Type`, `MaxCount`, `WorldState`, `Flag
 (@SGGUID+22, 'Stratholme - Group 022 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
 (@SGGUID+23, 'Stratholme - Group 023 - Skeletal Berserker (2) | Skeletal Guardian (2-3) | Ravaged Cadaver/Mangled Cadaver (2-3 in total)', 0, 7, 0, 0),
 (@SGGUID+24, 'Stratholme - Group 024 - Skeletal Guardian/Skeletal Berserker (5 in total, 2-3 of each)', 0, 5, 0, 0),
-(@SGGUID+25, 'Stratholme - Supply Crate (176224,176304,176307,176308,176309) - 60 of the 78 spots, 12 of each crate', 1, 60, 0, 32);
+(@SGGUID+25, 'Stratholme - Group 025 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 8 spots', 1, 5, 0, 0),
+(@SGGUID+26, 'Stratholme - Group 026 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 7 spots', 1, 5, 0, 0),
+(@SGGUID+27, 'Stratholme - Group 027 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 6 spots', 1, 5, 0, 0),
+(@SGGUID+28, 'Stratholme - Group 028 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 6 spots', 1, 5, 0, 0),
+(@SGGUID+29, 'Stratholme - Group 029 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 7 spots', 1, 5, 0, 0),
+(@SGGUID+30, 'Stratholme - Group 030 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 8 spots', 1, 5, 0, 0),
+(@SGGUID+31, 'Stratholme - Group 031 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 6 spots', 1, 5, 0, 0),
+(@SGGUID+32, 'Stratholme - Group 032 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 6 spots', 1, 5, 0, 0),
+(@SGGUID+33, 'Stratholme - Group 033 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 6 spots', 1, 5, 0, 0),
+(@SGGUID+34, 'Stratholme - Group 034 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 6 spots', 1, 5, 0, 0),
+(@SGGUID+35, 'Stratholme - Group 035 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 6 spots', 1, 5, 0, 0),
+(@SGGUID+36, 'Stratholme - Group 036 - Supply Crate (176224,176304,176307,176308,176309) - one of each, 5 of the 6 spots', 1, 5, 0, 0);
 
 -- Groups 001-023 (7 spawns): MinCount fills 4 spawns first, with 2 Skeletal Berserkers and 2 Skeletal Guardians.
 -- Chance 4: each of the 3 spawns left is a Skeletal Guardian at 4% (MaxCount 3): a third one in about one group in nine (11.5%).
 -- The other spawns get a Ravaged or a Mangled Cadaver at even odds, 2-3 cadavers in total: hence MinCount 0 and MaxCount 3 for both.
 -- Group 024 (5 spawns): 2 Skeletal Guardians and 2 Skeletal Berserkers, the fifth spawn is either of them at even odds.
--- Group 025 (78 spots, MaxCount 60): MinCount = MaxCount = 12 for each of the five Supply Crates, so each run has
--- 12 crates of each kind, 60 in all, on 60 spots drawn among the 78.
--- Flags 32 (0x20): an opened crate is not replaced on another spot, its own spot spawns a crate again after its respawn time.
+-- Groups 025-036 (6 to 8 spots each, MaxCount 5): MinCount = MaxCount = 1 for each of the five Supply Crates, so each group
+-- has one crate of each kind on 5 of its spots, 60 crates in all, 12 of each kind. Group 031 has its 6 spots spread over the city.
 INSERT INTO `spawn_group_entry` (`Id`, `Entry`, `MinCount`, `MaxCount`, `Chance`) VALUES
 (@SGGUID+1, 10381, 0, 3, 0), (@SGGUID+1, 10382, 0, 3, 0), (@SGGUID+1, 10390, 2, 3, 4), (@SGGUID+1, 10391, 2, 2, 0), -- Ravaged Cadaver, Mangled Cadaver, Skeletal Guardian, Skeletal Berserker
 (@SGGUID+2, 10381, 0, 3, 0), (@SGGUID+2, 10382, 0, 3, 0), (@SGGUID+2, 10390, 2, 3, 4), (@SGGUID+2, 10391, 2, 2, 0), -- Ravaged Cadaver, Mangled Cadaver, Skeletal Guardian, Skeletal Berserker
@@ -1463,7 +1473,18 @@ INSERT INTO `spawn_group_entry` (`Id`, `Entry`, `MinCount`, `MaxCount`, `Chance`
 (@SGGUID+22, 10381, 0, 3, 0), (@SGGUID+22, 10382, 0, 3, 0), (@SGGUID+22, 10390, 2, 3, 4), (@SGGUID+22, 10391, 2, 2, 0), -- Ravaged Cadaver, Mangled Cadaver, Skeletal Guardian, Skeletal Berserker
 (@SGGUID+23, 10381, 0, 3, 0), (@SGGUID+23, 10382, 0, 3, 0), (@SGGUID+23, 10390, 2, 3, 4), (@SGGUID+23, 10391, 2, 2, 0), -- Ravaged Cadaver, Mangled Cadaver, Skeletal Guardian, Skeletal Berserker
 (@SGGUID+24, 10390, 2, 3, 0), (@SGGUID+24, 10391, 2, 3, 0), -- Skeletal Guardian, Skeletal Berserker
-(@SGGUID+25, 176224, 12, 12, 0), (@SGGUID+25, 176304, 12, 12, 0), (@SGGUID+25, 176307, 12, 12, 0), (@SGGUID+25, 176308, 12, 12, 0), (@SGGUID+25, 176309, 12, 12, 0); -- Supply Crate
+(@SGGUID+25, 176224, 1, 1, 0), (@SGGUID+25, 176304, 1, 1, 0), (@SGGUID+25, 176307, 1, 1, 0), (@SGGUID+25, 176308, 1, 1, 0), (@SGGUID+25, 176309, 1, 1, 0), -- Supply Crate
+(@SGGUID+26, 176224, 1, 1, 0), (@SGGUID+26, 176304, 1, 1, 0), (@SGGUID+26, 176307, 1, 1, 0), (@SGGUID+26, 176308, 1, 1, 0), (@SGGUID+26, 176309, 1, 1, 0), -- Supply Crate
+(@SGGUID+27, 176224, 1, 1, 0), (@SGGUID+27, 176304, 1, 1, 0), (@SGGUID+27, 176307, 1, 1, 0), (@SGGUID+27, 176308, 1, 1, 0), (@SGGUID+27, 176309, 1, 1, 0), -- Supply Crate
+(@SGGUID+28, 176224, 1, 1, 0), (@SGGUID+28, 176304, 1, 1, 0), (@SGGUID+28, 176307, 1, 1, 0), (@SGGUID+28, 176308, 1, 1, 0), (@SGGUID+28, 176309, 1, 1, 0), -- Supply Crate
+(@SGGUID+29, 176224, 1, 1, 0), (@SGGUID+29, 176304, 1, 1, 0), (@SGGUID+29, 176307, 1, 1, 0), (@SGGUID+29, 176308, 1, 1, 0), (@SGGUID+29, 176309, 1, 1, 0), -- Supply Crate
+(@SGGUID+30, 176224, 1, 1, 0), (@SGGUID+30, 176304, 1, 1, 0), (@SGGUID+30, 176307, 1, 1, 0), (@SGGUID+30, 176308, 1, 1, 0), (@SGGUID+30, 176309, 1, 1, 0), -- Supply Crate
+(@SGGUID+31, 176224, 1, 1, 0), (@SGGUID+31, 176304, 1, 1, 0), (@SGGUID+31, 176307, 1, 1, 0), (@SGGUID+31, 176308, 1, 1, 0), (@SGGUID+31, 176309, 1, 1, 0), -- Supply Crate
+(@SGGUID+32, 176224, 1, 1, 0), (@SGGUID+32, 176304, 1, 1, 0), (@SGGUID+32, 176307, 1, 1, 0), (@SGGUID+32, 176308, 1, 1, 0), (@SGGUID+32, 176309, 1, 1, 0), -- Supply Crate
+(@SGGUID+33, 176224, 1, 1, 0), (@SGGUID+33, 176304, 1, 1, 0), (@SGGUID+33, 176307, 1, 1, 0), (@SGGUID+33, 176308, 1, 1, 0), (@SGGUID+33, 176309, 1, 1, 0), -- Supply Crate
+(@SGGUID+34, 176224, 1, 1, 0), (@SGGUID+34, 176304, 1, 1, 0), (@SGGUID+34, 176307, 1, 1, 0), (@SGGUID+34, 176308, 1, 1, 0), (@SGGUID+34, 176309, 1, 1, 0), -- Supply Crate
+(@SGGUID+35, 176224, 1, 1, 0), (@SGGUID+35, 176304, 1, 1, 0), (@SGGUID+35, 176307, 1, 1, 0), (@SGGUID+35, 176308, 1, 1, 0), (@SGGUID+35, 176309, 1, 1, 0), -- Supply Crate
+(@SGGUID+36, 176224, 1, 1, 0), (@SGGUID+36, 176304, 1, 1, 0), (@SGGUID+36, 176307, 1, 1, 0), (@SGGUID+36, 176308, 1, 1, 0), (@SGGUID+36, 176309, 1, 1, 0); -- Supply Crate
 
 INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`, `Chance`) VALUES
 (@SGGUID+1, @CGUID+1, -1, 0),(@SGGUID+1, @CGUID+2, -1, 0),(@SGGUID+1, @CGUID+3, -1, 0),(@SGGUID+1, @CGUID+95, -1, 0),(@SGGUID+1, @CGUID+96, -1, 0),(@SGGUID+1, @CGUID+148, -1, 0),(@SGGUID+1, @CGUID+149, -1, 0),
@@ -1490,14 +1511,18 @@ INSERT INTO `spawn_group_spawn` (`Id`, `Guid`, `SlotId`, `Chance`) VALUES
 (@SGGUID+22, @CGUID+51, -1, 0),(@SGGUID+22, @CGUID+52, -1, 0),(@SGGUID+22, @CGUID+53, -1, 0),(@SGGUID+22, @CGUID+130, -1, 0),(@SGGUID+22, @CGUID+131, -1, 0),(@SGGUID+22, @CGUID+178, -1, 0),(@SGGUID+22, @CGUID+179, -1, 0),
 (@SGGUID+23, @CGUID+63, -1, 0),(@SGGUID+23, @CGUID+64, -1, 0),(@SGGUID+23, @CGUID+65, -1, 0),(@SGGUID+23, @CGUID+144, -1, 0),(@SGGUID+23, @CGUID+145, -1, 0),(@SGGUID+23, @CGUID+192, -1, 0),(@SGGUID+23, @CGUID+193, -1, 0),
 (@SGGUID+24, @CGUID+127, -1, 0),(@SGGUID+24, @CGUID+128, -1, 0),(@SGGUID+24, @CGUID+129, -1, 0),(@SGGUID+24, @CGUID+176, -1, 0),(@SGGUID+24, @CGUID+177, -1, 0),
-(@SGGUID+25, @OGUID+332, -1, 0),(@SGGUID+25, @OGUID+333, -1, 0),(@SGGUID+25, @OGUID+334, -1, 0),(@SGGUID+25, @OGUID+335, -1, 0),(@SGGUID+25, @OGUID+336, -1, 0),(@SGGUID+25, @OGUID+337, -1, 0),(@SGGUID+25, @OGUID+338, -1, 0),(@SGGUID+25, @OGUID+339, -1, 0),(@SGGUID+25, @OGUID+340, -1, 0),(@SGGUID+25, @OGUID+341, -1, 0),
-(@SGGUID+25, @OGUID+342, -1, 0),(@SGGUID+25, @OGUID+343, -1, 0),(@SGGUID+25, @OGUID+344, -1, 0),(@SGGUID+25, @OGUID+345, -1, 0),(@SGGUID+25, @OGUID+346, -1, 0),(@SGGUID+25, @OGUID+347, -1, 0),(@SGGUID+25, @OGUID+348, -1, 0),(@SGGUID+25, @OGUID+349, -1, 0),(@SGGUID+25, @OGUID+350, -1, 0),(@SGGUID+25, @OGUID+351, -1, 0),
-(@SGGUID+25, @OGUID+352, -1, 0),(@SGGUID+25, @OGUID+353, -1, 0),(@SGGUID+25, @OGUID+354, -1, 0),(@SGGUID+25, @OGUID+355, -1, 0),(@SGGUID+25, @OGUID+356, -1, 0),(@SGGUID+25, @OGUID+357, -1, 0),(@SGGUID+25, @OGUID+358, -1, 0),(@SGGUID+25, @OGUID+359, -1, 0),(@SGGUID+25, @OGUID+360, -1, 0),(@SGGUID+25, @OGUID+361, -1, 0),
-(@SGGUID+25, @OGUID+362, -1, 0),(@SGGUID+25, @OGUID+363, -1, 0),(@SGGUID+25, @OGUID+364, -1, 0),(@SGGUID+25, @OGUID+365, -1, 0),(@SGGUID+25, @OGUID+366, -1, 0),(@SGGUID+25, @OGUID+367, -1, 0),(@SGGUID+25, @OGUID+368, -1, 0),(@SGGUID+25, @OGUID+369, -1, 0),(@SGGUID+25, @OGUID+370, -1, 0),(@SGGUID+25, @OGUID+371, -1, 0),
-(@SGGUID+25, @OGUID+372, -1, 0),(@SGGUID+25, @OGUID+373, -1, 0),(@SGGUID+25, @OGUID+374, -1, 0),(@SGGUID+25, @OGUID+375, -1, 0),(@SGGUID+25, @OGUID+376, -1, 0),(@SGGUID+25, @OGUID+377, -1, 0),(@SGGUID+25, @OGUID+378, -1, 0),(@SGGUID+25, @OGUID+379, -1, 0),(@SGGUID+25, @OGUID+380, -1, 0),(@SGGUID+25, @OGUID+381, -1, 0),
-(@SGGUID+25, @OGUID+382, -1, 0),(@SGGUID+25, @OGUID+383, -1, 0),(@SGGUID+25, @OGUID+384, -1, 0),(@SGGUID+25, @OGUID+385, -1, 0),(@SGGUID+25, @OGUID+386, -1, 0),(@SGGUID+25, @OGUID+387, -1, 0),(@SGGUID+25, @OGUID+388, -1, 0),(@SGGUID+25, @OGUID+389, -1, 0),(@SGGUID+25, @OGUID+390, -1, 0),(@SGGUID+25, @OGUID+391, -1, 0),
-(@SGGUID+25, @OGUID+818, -1, 0),(@SGGUID+25, @OGUID+819, -1, 0),(@SGGUID+25, @OGUID+820, -1, 0),(@SGGUID+25, @OGUID+821, -1, 0),(@SGGUID+25, @OGUID+822, -1, 0),(@SGGUID+25, @OGUID+823, -1, 0),(@SGGUID+25, @OGUID+824, -1, 0),(@SGGUID+25, @OGUID+825, -1, 0),(@SGGUID+25, @OGUID+826, -1, 0),(@SGGUID+25, @OGUID+827, -1, 0),
-(@SGGUID+25, @OGUID+828, -1, 0),(@SGGUID+25, @OGUID+829, -1, 0),(@SGGUID+25, @OGUID+830, -1, 0),(@SGGUID+25, @OGUID+831, -1, 0),(@SGGUID+25, @OGUID+832, -1, 0),(@SGGUID+25, @OGUID+833, -1, 0),(@SGGUID+25, @OGUID+834, -1, 0),(@SGGUID+25, @OGUID+835, -1, 0);
+(@SGGUID+25, @OGUID+333, -1, 0),(@SGGUID+25, @OGUID+345, -1, 0),(@SGGUID+25, @OGUID+357, -1, 0),(@SGGUID+25, @OGUID+369, -1, 0),(@SGGUID+25, @OGUID+381, -1, 0),(@SGGUID+25, @OGUID+818, -1, 0),(@SGGUID+25, @OGUID+819, -1, 0),(@SGGUID+25, @OGUID+822, -1, 0),
+(@SGGUID+26, @OGUID+335, -1, 0),(@SGGUID+26, @OGUID+347, -1, 0),(@SGGUID+26, @OGUID+359, -1, 0),(@SGGUID+26, @OGUID+371, -1, 0),(@SGGUID+26, @OGUID+383, -1, 0),(@SGGUID+26, @OGUID+820, -1, 0),(@SGGUID+26, @OGUID+821, -1, 0),
+(@SGGUID+27, @OGUID+332, -1, 0),(@SGGUID+27, @OGUID+344, -1, 0),(@SGGUID+27, @OGUID+356, -1, 0),(@SGGUID+27, @OGUID+368, -1, 0),(@SGGUID+27, @OGUID+380, -1, 0),(@SGGUID+27, @OGUID+823, -1, 0),
+(@SGGUID+28, @OGUID+337, -1, 0),(@SGGUID+28, @OGUID+349, -1, 0),(@SGGUID+28, @OGUID+361, -1, 0),(@SGGUID+28, @OGUID+373, -1, 0),(@SGGUID+28, @OGUID+385, -1, 0),(@SGGUID+28, @OGUID+826, -1, 0),
+(@SGGUID+29, @OGUID+343, -1, 0),(@SGGUID+29, @OGUID+355, -1, 0),(@SGGUID+29, @OGUID+367, -1, 0),(@SGGUID+29, @OGUID+379, -1, 0),(@SGGUID+29, @OGUID+391, -1, 0),(@SGGUID+29, @OGUID+824, -1, 0),(@SGGUID+29, @OGUID+828, -1, 0),
+(@SGGUID+30, @OGUID+339, -1, 0),(@SGGUID+30, @OGUID+351, -1, 0),(@SGGUID+30, @OGUID+363, -1, 0),(@SGGUID+30, @OGUID+375, -1, 0),(@SGGUID+30, @OGUID+387, -1, 0),(@SGGUID+30, @OGUID+825, -1, 0),(@SGGUID+30, @OGUID+827, -1, 0),(@SGGUID+30, @OGUID+829, -1, 0),
+(@SGGUID+31, @OGUID+338, -1, 0),(@SGGUID+31, @OGUID+350, -1, 0),(@SGGUID+31, @OGUID+362, -1, 0),(@SGGUID+31, @OGUID+374, -1, 0),(@SGGUID+31, @OGUID+386, -1, 0),(@SGGUID+31, @OGUID+835, -1, 0),
+(@SGGUID+32, @OGUID+340, -1, 0),(@SGGUID+32, @OGUID+352, -1, 0),(@SGGUID+32, @OGUID+364, -1, 0),(@SGGUID+32, @OGUID+376, -1, 0),(@SGGUID+32, @OGUID+388, -1, 0),(@SGGUID+32, @OGUID+830, -1, 0),
+(@SGGUID+33, @OGUID+342, -1, 0),(@SGGUID+33, @OGUID+354, -1, 0),(@SGGUID+33, @OGUID+366, -1, 0),(@SGGUID+33, @OGUID+378, -1, 0),(@SGGUID+33, @OGUID+390, -1, 0),(@SGGUID+33, @OGUID+831, -1, 0),
+(@SGGUID+34, @OGUID+334, -1, 0),(@SGGUID+34, @OGUID+346, -1, 0),(@SGGUID+34, @OGUID+358, -1, 0),(@SGGUID+34, @OGUID+370, -1, 0),(@SGGUID+34, @OGUID+382, -1, 0),(@SGGUID+34, @OGUID+833, -1, 0),
+(@SGGUID+35, @OGUID+336, -1, 0),(@SGGUID+35, @OGUID+348, -1, 0),(@SGGUID+35, @OGUID+360, -1, 0),(@SGGUID+35, @OGUID+372, -1, 0),(@SGGUID+35, @OGUID+384, -1, 0),(@SGGUID+35, @OGUID+834, -1, 0),
+(@SGGUID+36, @OGUID+341, -1, 0),(@SGGUID+36, @OGUID+353, -1, 0),(@SGGUID+36, @OGUID+365, -1, 0),(@SGGUID+36, @OGUID+377, -1, 0),(@SGGUID+36, @OGUID+389, -1, 0),(@SGGUID+36, @OGUID+832, -1, 0);
 
 -- INSERT INTO `spawn_group_formation` (`Id`, `FormationType`, `FormationSpread`, `FormationOptions`, `PathId`, `MovementType`, `Comment`) VALUES
 -- INSERT INTO `waypoint_path_name` (`PathId`, `Name`) VALUES
