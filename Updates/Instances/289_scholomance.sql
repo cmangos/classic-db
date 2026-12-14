@@ -30,6 +30,15 @@ INSERT INTO `creature_movement` (`id`, `point`, `PositionX`, `PositionY`, `Posit
 (@CGUID+24, 14, 200.36, 41.39, 115.70, 100, 0, 0),
 (@CGUID+24, 15, 187.25, 33.71, 115.71, 100, 0, 0),
 (@CGUID+24, 16, 173.79, 40.42, 115.71, 100, 0, 0),
+(@CGUID+27, 1, 198.90213, 126.34264, 134.91177, 100, 0, 0), -- Spline 3
+(@CGUID+27, 2, 200.49414, 101.82671, 128.4347, 100, 0, 0), -- Spline 4
+(@CGUID+27, 3, 212.10492, 87.13394, 128.94424, 100, 0, 0), -- Waypoint Spline
+(@CGUID+27, 4, 211.94995, 86.793365, 129.9538, 100, 0, 0), -- Waypoint
+(@CGUID+27, 5, 212.08867, 94.887436, 128.94542, 100, 0, 0), -- Waypoint Spline
+(@CGUID+27, 6, 212.08867, 95.137436, 130.44542, 100, 0, 0), -- Waypoint Spline
+(@CGUID+27, 7, 212.22739, 100.98151, 129.93704, 100, 0, 0), -- Waypoint
+(@CGUID+27, 8, 211.82407, 94.00393, 128.4346, 100, 0, 0), -- Spline Type: 1 (Stop)
+(@CGUID+27, 9, 208.23633, 77.914444, 128.4347, 100, 1, 407501), -- Spline Endpoint, Starts Random Movement
 (@CGUID+34, 1, 202.90, 22.91, 89.01, 100, 0, 0),
 (@CGUID+34, 2, 187.73, 24.21, 89.00, 100, 0, 0),
 (@CGUID+34, 3, 184.40, 24.02, 88.91, 100, 0, 0),
@@ -332,7 +341,7 @@ INSERT INTO `creature` (`guid`, `id`, `map`, `position_x`, `position_y`, `positi
 (@CGUID+24, 4075, 289, 161.914, 51.8159, 115.791, 2.89725, 7200, 7200, 0, 2), -- Rat (CreateObject2, another CreateObject2 at 162.003, 50.8249, 115.786 & 162.359, 46.8484, 115.766, all runners that spawn at some point and do paths?)
 (@CGUID+25, 4075, 289, 162.617, 29.4026, 90.3063, 3.33358, 7200, 7200, 0, 0), -- Rat (CreateObject2)
 (@CGUID+26, 4075, 289, 137.01, 45.3373, 102.825, 2.75762, 7200, 7200, 2, 1), -- Rat (CreateObject2)
-(@CGUID+27, 4075, 289, 170.162, 126.077, 146.253, 0.279253, 7200, 7200, 0, 0), -- Rat (CreateObject2, path)
+(@CGUID+27, 4075, 289, 170.162, 126.077, 146.253, 0.279253, 7200, 7200, 0, 2), -- Rat (CreateObject2)
 (@CGUID+28, 4075, 289, 143.032, 5.50201, 89.0359, 4.92183, 7200, 7200, 1, 1), -- Rat (CreateObject2)
 (@CGUID+29, 4075, 289, 187.813, 111.283, 110.953, 2.1293, 7200, 7200, 0, 0), -- Rat (CreateObject2)
 (@CGUID+30, 4075, 289, 212.551, 129.168, 109.742, 0.296706, 7200, 7200, 2, 1), -- Rat (CreateObject2, changing o: 0.296706,3.40525,1.50145,1.1911,1.36607,0.296706,0.296706)
@@ -809,8 +818,9 @@ INSERT INTO `game_event_gameobject` (`guid`, `event`) VALUES
 -- DBSCRIPTS
 -- =========
 
-DELETE FROM `dbscripts_on_creature_movement` WHERE `id` IN (1043201);
+DELETE FROM `dbscripts_on_creature_movement` WHERE `id` IN (407501,1043201);
 INSERT INTO `dbscripts_on_creature_movement` (`id`, `delay`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
+(407501, 0, 20, 1, 1, 0, 0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0, 'Rat (4075) - MovementType 1 and Spawndist 1'),
 (1043201, 1000, 0, 0, 0, 0, 0, 0, 0, 7194, 0, 0, 0, 0, 0, 0, 0, ''),
 (1043201, 10000, 0, 0, 0, 0, 0, 0, 0, 7193, 0, 0, 0, 0, 0, 0, 0, ''),
 (1043201, 20000, 0, 0, 0, 0, 0, 0, 0, 7191, 0, 0, 0, 0, 0, 0, 0, '');
