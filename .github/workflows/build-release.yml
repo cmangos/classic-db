@@ -238,6 +238,13 @@ jobs:
           title: "Development Build(${{env.BUILD_DATE}})"
           files: releases
 
+      - name: Publish the Databases for SQLite
+        env:
+          GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
+          GH_REPO: "${{ github.repository }}"
+        run: |
+          python "${{env.DB_FOLDER}}\utilities\publish_sqlite.py" "${{env.EXPANSION_NAME}}" "${{env.FINAL_SQL_FOLDER}}" "${{env.CORE_FOLDER}}" "${{github.workspace}}\sqlite" --upload
+
   notify-success:
     name: Send Notification to Discord on Success
     runs-on: ubuntu-latest
