@@ -420,7 +420,7 @@ function try_set_mysql_path()
   fi
 
   local foundMysqlPath=$(type -P "mysql" 2> /dev/null)
-  if [ foundMysqlPath != "" ]
+  if [[ "$foundMysqlPath" != "" ]]
   then
     MYSQL_PATH="$foundMysqlPath"
   else
@@ -459,6 +459,16 @@ print_underline()
   echo "${1//?/${2:--}}"
 }
 
+# read one key into CHOICE. A menu needs a single key: Enter typed after it is
+# still pending when the next prompt is shown, so an empty answer is asked again
+function read_menu_choice()
+{
+  CHOICE=""
+  while [[ "$CHOICE" = "" ]]; do
+    read -n 1 -e -p "Please enter your choice.....: " CHOICE || exit 1
+  done
+}
+
 function print_header()
 {
   clear
@@ -494,13 +504,23 @@ function set_try_root_connect_to_db
     return
   fi
 
+  if [ "$showstatus" = true ] && ! check_mysql_binary; then
+    echo ">>> $ERRORS"
+    wait_key
+    false
+    return
+  fi
+
   while true; do
     if [ "$showstatus" = true ]; then
       clear
       print_underline "Root access required to continue" "="
       echo
-      read -e -p    "Enter MySQL root user...........: " ROOTUSERNAME
-      read -e -s -p "Enter MySQL root password.......: " ROOTPASSWORD
+      ROOTUSERNAME=""
+      while [[ "$ROOTUSERNAME" = "" ]]; do
+        read -e -p    "Enter MySQL root user...........: " ROOTUSERNAME || exit 1
+      done
+      IFS= read -r -e -s -p "Enter MySQL root password.......: " ROOTPASSWORD
       echo "**********"
       echo -n "Checking mysql database accessibility with root access..."
     fi
@@ -512,7 +532,7 @@ function set_try_root_connect_to_db
       echo ">>> $ERRORS"
       STATUS_ROOT_SUCCESS=false
       read -n 1 -e -p "Do you want to retry? (y/N).....: " CHOICE
-      if [ "${CHOICE}" = "y" ] || [ "${CHOICE}" = "Y"]; then
+      if [ "${CHOICE}" = "y" ] || [ "${CHOICE}" = "Y" ]; then
         continue
       fi
       false
@@ -2490,7 +2510,7 @@ function manage_realmlist_menu()
     echo "> 4) Refresh realm list"
     echo "> 9) Return to main menu"
     echo
-    read -n 1 -e -p "Please enter your choice.....: " CHOICE
+    read_menu_choice
 
     case $CHOICE in
       "1") realm_edit; wait_key;;
@@ -2516,7 +2536,7 @@ function backup_create_db_menu()
     echo "> 4) Create a new backup of '${LOGS_DB_NAME}' databases"
     echo "> 9) Go to previous menu"
     echo
-    read -n 1 -e -p "Please enter your choice.....: " CHOICE
+    read_menu_choice
 
     case $CHOICE in
       "1") backup_create "WORLD"; wait_key;;
@@ -2542,7 +2562,7 @@ function backup_restore_db_menu()
     echo "> 4) Restore previous backup of '${LOGS_DB_NAME}' databases"
     echo "> 9) Go to previous menu"
     echo
-    read -n 1 -e -p "Please enter your choice.....: " CHOICE
+    read_menu_choice
 
     case $CHOICE in
       "1") backup_restore "WORLD"; wait_key;;
@@ -2568,7 +2588,7 @@ function manage_backup_menu()
     echo "> 4) Delete a backup file"
     echo "> 9) Go to previous menu"
     echo
-    read -n 1 -e -p "Please enter your choice.....: " CHOICE
+    read_menu_choice
 
     case $CHOICE in
       "1") download_latest_backup_file;;
@@ -2600,7 +2620,7 @@ function advanced_db_install_menu()
 	echo "> 8) Create and fill playerbots db"
     echo "> 9) Return to previous menu"
     echo
-    read -n 1 -e -p "Please enter your choice.....: " CHOICE
+    read_menu_choice
 
     case $CHOICE in
       "1") check_settings_menu;;
@@ -2639,7 +2659,7 @@ function full_db_install_menu()
     echo "> 8) Advanced database management menu"
     echo "> 9) Return to main menu"
     echo
-    read -n 1 -e -p "Please enter your choice.....: " CHOICE
+    read_menu_choice
 
     case $CHOICE in
       "1") create_all_databases_and_user; wait_key;;
@@ -2662,6 +2682,8 @@ function check_settings_menu()
     local mysql_ok=false
     local core_path_ok=false
     local connection_ok=false
+    local root_only=false
+    local user_error=""
     if ! check_mysql_binary; then
       current_errors+=("$ERRORS")
       mysql_ok=false
@@ -2669,7 +2691,12 @@ function check_settings_menu()
       mysql_ok=true
       echo -ne "Connecting to DB server, please wait..."
       if ! try_connect_to_db; then
-        current_errors+=("$ERRORS")
+        if [ "$STATUS_ROOT_SUCCESS" = true ]; then
+          root_only=true
+          user_error="$ERRORS"
+        else
+          current_errors+=("$ERRORS")
+        fi
         connection_ok=false
       fi
       echo -ne "\033[0K\r"
@@ -2688,9 +2715,14 @@ function check_settings_menu()
       for err in "${current_errors[@]}";do
         echo ">>> $err"
       done
-    else
+    elif [ "$root_only" = false ]; then
       echo
       check_dbs_accessibility
+    fi
+    if [ "$root_only" = true ]; then
+      echo "Root access is working."
+      echo "User '$MYSQL_USERNAME' cannot connect: $user_error"
+      echo "This is normal before the full installation (4 in the main menu), which creates this user."
     fi
     if [[ "$STATUS_USER_SUCCESS" = false ]] && [[ "$STATUS_ROOT_SUCCESS" = false ]]; then
       echo ">>> At least root access or user access should be possible to exit from this menu"
@@ -2711,7 +2743,7 @@ function check_settings_menu()
       echo "> 9) Exit"
     fi
     echo
-    read -n 1 -e -p "Please enter your choice.....: " CHOICE
+    read_menu_choice
 
     case $CHOICE in
       "1") change_mysql_settings; save_settings; set_sql_queries;;
@@ -2766,7 +2798,7 @@ function main_menu()
     echo "> 7) Manage your DB backup"
     echo "> 9) Quit"
     echo
-    read -n 1 -e -p "Please enter your choice.....: " CHOICE
+    read_menu_choice
 
     case $CHOICE in
       "1") check_settings_menu;;
